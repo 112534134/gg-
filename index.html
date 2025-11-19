@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <title>弓兵保衛基地</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>🏹 弓兵保衛基地小遊戲</h1>
+
+    <div id="info">
+        <span>基地 HP：<span id="hp">100</span></span>
+        <span>分數：<span id="score">0</span></span>
+    </div>
+
+    <canvas id="gameCanvas" width="800" height="500"></canvas>
+
+    <div id="gameOver" class="hidden">
+        <h2>遊戲結束！</h2>
+        <p id="finalScore"></p>
+        <button onclick="restartGame()">重新開始</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
